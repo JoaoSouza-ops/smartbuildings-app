@@ -15,7 +15,6 @@ Aplicativo **Web e Mobile** (Android, iOS e Web) do ecossistema **SmartBuildings
 - [Visão Geral](#-visão-geral)
 - [Arquitetura e Integração](#-arquitetura-e-integração)
 - [Funcionalidades e Telas](#-funcionalidades-e-telas)
-- [Demonstração](#-demonstração)
 - [Stack Tecnológica](#-stack-tecnológica)
 - [Contrato de Integração com a API](#-contrato-de-integração-com-a-api)
 - [Estrutura do Projeto](#-estrutura-do-projeto)
