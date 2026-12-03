@@ -5,7 +5,7 @@ import {
 } from "react-native";
 
 // ─── Config ───────────────────────────────────────────────────────────────────
-const WS_URL        = "ws://10.44.117.200:8000/ws/feed";
+const WS_URL        = "ws://10.50.95.200:8000/ws/feed";
 const API_KEY_ADMIN = "chave_secreta_admin_123";
 
 // ─── Payload real do manager.broadcast() ─────────────────────────────────────
