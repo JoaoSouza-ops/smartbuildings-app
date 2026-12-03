@@ -79,19 +79,6 @@ O aplicativo utiliza navegação por abas inferiores (`@react-navigation/bottom-
 
 ---
 
-## 📸 Demonstração
-
-<!-- Substitua os arquivos abaixo por screenshots reais em docs/assets/ -->
-
-|                Cadastro Biométrico                 |                  Terminais de Borda                   |
-| :------------------------------------------------: | :---------------------------------------------------: |
-| ![Cadastro Biométrico](./docs/assets/cadastro.png) | ![Terminais de Borda](./docs/assets/dispositivos.png) |
-
-|      Exceções de Acesso (Overrides)       |              Fluxo de Acesso em Tempo Real              |
-| :---------------------------------------: | :-----------------------------------------------------: |
-| ![Overrides](./docs/assets/overrides.png) | ![Segurança em Tempo Real](./docs/assets/seguranca.png) |
-
----
 
 ## 🧰 Stack Tecnológica
 
